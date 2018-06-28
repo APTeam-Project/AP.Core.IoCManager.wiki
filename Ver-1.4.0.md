@@ -54,7 +54,7 @@ The code would be along the lines of:
         //IoC.Container.RegisterAssemblyTypes("Service", ReuseType.Singleton);
     }
 ```
-# Controller Inject Service
+## Controller Inject Service
     public class ValuesController : ControllerBase
     {
         private readonly IDemoService _demoSrv;
