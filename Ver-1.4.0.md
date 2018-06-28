@@ -1,4 +1,4 @@
-# Change method Registration IServiceCollectioncan
+## Change method Registration IServiceCollectioncan
 ```
     public IServiceProvider ConfigureServices(IServiceCollection services)
     {
@@ -10,7 +10,7 @@
 
 ### IoC.Container.RegisterFromServiceCollection(services) => IoC.Container.Populate(services);
 ```
-# Add method IoC.Container.RegisterAssemblyTypes('endType')
+## Add method IoC.Container.RegisterAssemblyTypes('endType')
 ```
     public interface IDemoService : IBaseService
     {
